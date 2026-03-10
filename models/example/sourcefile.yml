@@ -1,0 +1,7 @@
+sources:
+  - name: DATABUILDTOOL
+    database: DATABUILDTOOL
+    schema: DBT_SCHEMA
+    tables:
+      - name: PETS
+      
